@@ -81,30 +81,6 @@ Hoje estou fazendo o TCC no LABTRAN, sobre otimização de um simulador computac
 
 <br>
 
-<!-- ===================== ESTATÍSTICAS ===================== -->
-## Estatísticas
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=EudesSVFilho&show_icons=true&hide_border=true&bg_color=0D1117&title_color=10B981&icon_color=34D399&text_color=C9D1D9&highlight_color=0B2E26">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=EudesSVFilho&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=047857&icon_color=10B981&text_color=1F2328&highlight_color=D1FAE5">
-    <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=EudesSVFilho&show_icons=true&hide_border=true&bg_color=0D1117&title_color=10B981&icon_color=34D399&text_color=C9D1D9&highlight_color=0B2E26">
-  </picture>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EudesSVFilho&layout=compact&hide_border=true&bg_color=0D1117&title_color=10B981&text_color=C9D1D9" alt="Linguagens mais usadas"/>
-  <img src="https://streak-stats.demolab.com/?user=EudesSVFilho&theme=tokyonight&hide_border=true&current_color=10B981" alt="Sequência de commits"/>
-</p>
-
-<br>
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/10B981/EudesSVFilho" alt="Gráfico de contribuições" width="100%"/>
-</p>
-
-<br>
-
 <!-- ===================== CONTATO ===================== -->
 ## Contato
 
