@@ -87,7 +87,7 @@ Hoje estou fazendo o TCC no LABTRAN, sobre otimização de um simulador computac
 
 | Repositório | Descrição |
 | :--- | :--- |
-| [**`Faculdade`**](https://github.com/EudesSVFilho/Faculdade) | Portfólio acadêmico organizado por disciplina: Métodos Numéricos para EDO/EDP (RK4, MDF, Difusão 1D, Advecção 1D e Volumes Finitos), Machine Learning e Otimização (EDA, SVM, Naive Bayes, SMOTE, PSO e Evolução Diferencial), Equações Diferenciais I, Projeto de Engenharia de Software (GALVIRO) e artigo do XXVI ENMC (2023). |
+| [**`Faculdade`**](https://github.com/EudesSVFilho/Faculdade) | Portfólio acadêmico organizado por disciplina: Métodos Numéricos para EDO/EDP (RK4, MDF, Difusão 1D, Advecção 1D e Volumes Finitos), Machine Learning e Otimização (EDA, SVM, Naive Bayes, SMOTE, PSO e Evolução Diferencial), Sistemas de Bancos de Dados (Modelos OO/Redes, DER Peter Chen, Lógico e Físico SQLite), Equações Diferenciais I, Projeto de Engenharia de Software (GALVIRO) e artigo do XXVI ENMC (2023). |
 | [**`Jogo`**](https://github.com/EudesSVFilho/Jogo) | Páginas públicas e documentação do aplicativo Android **Carros do Brasil Quiz** ([acessar site](https://eudessvfilho.github.io/Jogo/)). |
 
 <br>
