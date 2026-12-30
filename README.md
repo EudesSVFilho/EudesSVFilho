@@ -72,12 +72,23 @@ Hoje estou fazendo o TCC no LABTRAN, sobre otimização de um simulador computac
 
 | Período | O quê | Detalhes |
 | :--- | :--- | :--- |
-| **2026** | [Carros do Brasil Quiz](https://eudessvfilho.github.io/Jogo/) (App Android) | Aplicativo Android offline com 504 desafios (66 marcas e 438 modelos), pronto para a Play Store. Front-end em JS/HTML5/CSS3 empacotado com Capacitor 8 e camada nativa em Java/Gradle, pipeline concorrente em Python (Pillow) para 439 imagens WebP, segurança local (PBKDF2-HMAC-SHA256, CTR+HMAC, CSP offline, R8) e 80+ testes E2E no Puppeteer. |
+| **2026** | [Carros do Brasil Quiz](https://eudessvfilho.github.io/Jogo/) (App Android) | Aplicativo Android offline com 504 desafios (66 marcas e 438 modelos), pronto para a Play Store. Front-end em JS/HTML5/CSS3 empacotado com Capacitor 8 e camada nativa em Java/Gradle, pipeline concorrente em Python (Pillow) para 439 imagens WebP, segurança local (PBKDF2-HMAC-SHA256, CTR+HMAC, CSP offline, R8) e 80+ testes E2E no Puppeteer. ([Repositório](https://github.com/EudesSVFilho/Jogo)) |
+| **2026** | [GALVIRO — Sistema de Vendas](https://github.com/EudesSVFilho/Faculdade/tree/main/engenharia-de-software/galviro) (PES / UERJ) | Aplicação web full-stack de e-commerce desenvolvida em Projeto de Engenharia de Software, com API REST em Python/Flask, autenticação JWT + bcrypt, banco SQLite, baixa automática de estoque e painel administrativo completo. |
 | **2026 a atual** | TCC: otimização de simulador 3D no LABTRAN (UERJ) | Faço profiling do simulador e implemento otimizações de performance (HPC/OpenACC) sem reescrever tudo nem trocar a infraestrutura. Valido cada mudança comparando os resultados com o modelo original. Cuido do cronograma, dos testes e das entregas. |
 | **2026 a atual** | Serra Rocketry, setor de Propulsão (IPRJ/UERJ) | Entrei em 2026, no mesmo período do Grupo de Robótica. O setor de Propulsão cuida dos motores e do propelente dos foguetes experimentais da equipe. |
 | **2026 a atual** | Grupo de Robótica (UERJ / IPRJ) | Equipe com gente de áreas diferentes, montagem e teste de protótipo. |
-| **2022 a 2024** | Iniciação científica em Modelagem Computacional | Análise de grandes volumes de dados simulados, relatórios técnicos e visualizações. Autor e apresentador de *"Características Estruturais do Grafeno Dopado com Nitrogênio"* no XXVI ENMC / XIV ECTM (2023). |
-| **2021 a atual** | Engenharia de Computação, UERJ-IPRJ | 132 créditos obrigatórios e 16 eletivos concluídos, CR 7,91. Notas mais altas: Engenharia Econômica (9,50), Métodos Numéricos de Otimização (9,40), Estudo de Casos Empresariais (9,10), Projeto e Análise de Algoritmos (8,50). Em 2026/2: Processos Estocásticos, Modelos Lineares e Sistemas de Bancos de Dados. |
+| **2022 a 2024** | Iniciação científica em Modelagem Computacional | Análise de grandes volumes de dados simulados, relatórios técnicos e visualizações. Autor e apresentador de [*"Características Estruturais do Grafeno Dopado com Nitrogênio"*](https://github.com/EudesSVFilho/Faculdade/blob/main/iniciacao-cientifica-enmc2023/enmc2023_grafeno_dopado_nitrogenio.pdf) no XXVI ENMC / XIV ECTM (2023). |
+| **2021 a atual** | [Engenharia de Computação, UERJ-IPRJ](https://github.com/EudesSVFilho/Faculdade) | 132 créditos obrigatórios e 16 eletivos concluídos, CR 7,91. Notas mais altas: Engenharia Econômica (9,50), Métodos Numéricos de Otimização (9,40), Estudo de Casos Empresariais (9,10), Projeto e Análise de Algoritmos (8,50). Em 2026/2: Processos Estocásticos, Modelos Lineares e Sistemas de Bancos de Dados. |
+
+<br>
+
+<!-- ===================== REPOSITÓRIOS EM DESTAQUE ===================== -->
+## Repositórios em destaque
+
+| Repositório | Descrição |
+| :--- | :--- |
+| [**`Faculdade`**](https://github.com/EudesSVFilho/Faculdade) | Portfólio acadêmico organizado por disciplina: Métodos Numéricos para EDO/EDP (RK4, MDF, Difusão 1D, Advecção 1D e Volumes Finitos), Machine Learning e Otimização (EDA, SVM, Naive Bayes, SMOTE, PSO e Evolução Diferencial), Equações Diferenciais I, Projeto de Engenharia de Software (GALVIRO) e artigo do XXVI ENMC (2023). |
+| [**`Jogo`**](https://github.com/EudesSVFilho/Jogo) | Páginas públicas e documentação do aplicativo Android **Carros do Brasil Quiz** ([acessar site](https://eudessvfilho.github.io/Jogo/)). |
 
 <br>
 
